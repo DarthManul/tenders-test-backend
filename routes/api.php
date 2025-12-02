@@ -12,4 +12,4 @@ Route::middleware('auth:sanctum')
         Route::post('/', [TenderController::class, 'store'])->name('tenders.store');
     });
 
-Route::post('login', [LoginController::class, 'login']);
+Route::post('login', [LoginController::class, 'login'])->name('login');
